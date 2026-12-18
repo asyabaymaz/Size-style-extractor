@@ -92,6 +92,7 @@ def find_quantity_near(lines: List[str], idx: int, radius: int = 5) -> int:
 
 # ------------------------- Config -------------------------
 LABEL_PATTERNS: Sequence[str] = (
+    r"Size\s*[-–—]\s*Style:",
     r"Size/Style:",
     r"Shirt Size/Style:",
     r"Shirt Size:",
